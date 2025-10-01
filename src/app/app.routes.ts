@@ -10,4 +10,12 @@ export const routes: Routes = [
     redirectTo: 'home',
     pathMatch: 'full',
   },
+  {
+    path: 'sobre',
+    loadComponent: () => import('./sobre/sobre.page').then( m => m.SobrePage)
+  },
+  {
+    path: 'pagina-api',
+    loadComponent: () => import('./pagina-api/pagina-api.page').then( m => m.PaginaApiPage)
+  },
 ];
